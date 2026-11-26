@@ -1,0 +1,10 @@
+# Direct dependencies pinned to the working development environment.
+fastapi[standard]==0.165.0
+python-multipart==0.0.34
+pypdf==7.1.1
+docx2txt==0.9
+langchain-text-splitters==1.1.3
+sentence-transformers==6.3.0
+chromadb==1.5.9
+langchain-ollama==1.2.0
+langchain-core==1.8.4

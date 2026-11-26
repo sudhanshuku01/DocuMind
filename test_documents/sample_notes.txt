@@ -1,0 +1,9 @@
+DocuMind Learning Notes
+
+Retrieval-Augmented Generation combines information retrieval with text generation.
+
+Document ingestion extracts text from source files.
+
+Chunking divides long text into smaller pieces.
+
+Embeddings represent text as numerical vectors.
